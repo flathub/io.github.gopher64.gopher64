@@ -23,8 +23,8 @@ modules:
       - install -D io.github.gopher64.gopher64.metainfo.xml -t /app/share/metainfo
     sources:
       - type: file
-        url: https://github.com/gopher64/gopher64/releases/download/v1.2.4/gopher64-linux-x86_64
-        sha256: d8d342936d5178ec9eccf7e9d793ae11b8fae57c9b98481d65cc3542901d9ab3
+        url: https://github.com/gopher64/gopher64/releases/download/v1.2.6/gopher64-linux-x86_64
+        sha256: e2664b91efaac4ea344a658426b7c84a4af35353b029b2d769679b6cd3318c85
         only-arches:
           - x86_64
         x-checker-data:
@@ -34,8 +34,8 @@ modules:
           version-query: .tag_name
           url-query: .assets[] | select(.name|contains("linux-x86_64")) | .browser_download_url
       - type: file
-        url: https://github.com/gopher64/gopher64/releases/download/v1.2.4/gopher64-linux-aarch64
-        sha256: 738390197d834093246d1055b578399c7935a873b855edf5a4a442c57012144b
+        url: https://github.com/gopher64/gopher64/releases/download/v1.2.6/gopher64-linux-aarch64
+        sha256: 05f5ae8c60e1f5ca228defa1f9df64d5374287ec945e8f12a4a451c1b0e963c2
         only-arches:
           - aarch64
         x-checker-data:
